@@ -311,6 +311,12 @@ export const devToolsInput: DevToolsInput = {
           platforms: ['Service'],
           affiliation: 'Web of Things Open Source Projects',
         },
+        {
+          name: 'Test Title',
+          repoUrl: 'https://github.com/eclipse-thingweb/wotpy',
+          platforms: ['Library'],
+          affiliation: 'test',
+        },
       ],
     },
   },
