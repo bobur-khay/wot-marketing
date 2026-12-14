@@ -1,5 +1,12 @@
 [
   {
+    "title": "asfdasdf",
+    "url": "https://de.wikipedia.org/wiki/Wikipedia:Hauptseite",
+    "type": "Press Release",
+    "publisher": "asfasf",
+    "date": "ajsdpoij"
+  },
+  {
     "title": "W3C Web of Things (WoT) support in Azure IoT Operations",
     "url": "https://techcommunity.microsoft.com/blog/iotblog/w3c-web-of-things-wot-support-in-azure-iot-operations/4511215",
     "type": "Blog Post",
