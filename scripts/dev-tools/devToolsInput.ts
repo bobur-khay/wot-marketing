@@ -294,6 +294,11 @@ export const devToolsInput: DevToolsInput = {
           repoUrl: 'https://github.com/project-eria/gateway-knx',
           platforms: ['Service'],
         },
+        {
+          repoUrl: 'https://github.com/eclipse-thingweb/wotpy',
+          platforms: ['Browser'],
+          affiliation: 'bwb',
+        },
       ],
     },
     'Online Things': {
