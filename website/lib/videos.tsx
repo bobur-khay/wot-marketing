@@ -18,6 +18,7 @@ import thumbAsc2020 from '@/public/video-previews/video-thumbnail-asc-2020.jpg';
 import thumbSiemens from '@/public/video-previews/video-thumbnail-siemens.jpg';
 import thumbLemonbeat from '@/public/video-previews/video-thumbnail-lemonbeat.jpg';
 import thumbJeffJaffe from '@/public/video-previews/video-thumbnail-jeff-jaffe.png';
+import thumbIssue34 from '@/public/video-previews/video-thumbnail-issue-34.jpg';
 
 export interface Video {
   title: string;
@@ -70,6 +71,11 @@ export const VIDEO_SECTIONS: VideoSection[] = [
       </Typography>
     ),
     videos: [
+      {
+        title: 'Test video',
+        url: 'https://www.youtube.com/watch?v=kQf7sUyjQ_o',
+        thumbnail: thumbIssue34,
+      },
       {
         title: "Global Summit for Node.js'22 - Bringing the Power of the Web to the IoT: Web of Things and node-wot",
         url: 'https://www.youtube.com/watch?v=NkVrqSs-KOs',
