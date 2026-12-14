@@ -311,6 +311,12 @@ export const devToolsInput: DevToolsInput = {
           platforms: ['Service'],
           affiliation: 'Web of Things Open Source Projects',
         },
+        {
+          repoUrl: 'https://github.com/wot-oss/tmc-ui',
+          platforms: ['Library'],
+          affiliation: 'asdf',
+          languages: ['Assembly', 'bob.js'],
+        },
       ],
     },
   },
