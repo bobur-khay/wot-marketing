@@ -63,6 +63,13 @@
     "date": "2021-08"
   },
   {
+    "title": "Test Article",
+    "url": "https://de.wikipedia.org/wiki/Wikipedia:Hauptseite",
+    "type": "Press Release",
+    "publisher": "Bobur Khayitov",
+    "date": "2020-08"
+  },
+  {
     "title": "(DE) IoT: Smartes Edge Device sucht Kontakte",
     "url": "https://new.siemens.com/de/de/unternehmen/stories/forschung-technologien/folder-topics/web-of-things.html",
     "type": "News",
