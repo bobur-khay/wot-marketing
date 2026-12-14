@@ -97,4 +97,11 @@ export const ARTICLES: Article[] = [
     publisher: 'OPC Foundation',
     date: '2016-04',
   },
+  {
+    title: 'Test Article',
+    url: 'https://www.youtube.com/watch',
+    type: 'News',
+    publisher: 'Bobur Khayitov',
+    date: '2003-06',
+  },
 ];
