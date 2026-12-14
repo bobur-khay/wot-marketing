@@ -244,6 +244,14 @@ export const devToolsInput: DevToolsInput = {
           repoUrl: 'https://github.com/danielpeintner/wot-fxui',
           platforms: ['Browser', 'Application'],
         },
+        {
+          name: 'Override test',
+          description: 'Override description',
+          repoUrl: 'https://github.com/eclipse-thingweb/wotpy',
+          homepageUrl: 'https://app.netlify.com/projects/wot-marketing-personal-repo/configuration/general',
+          platforms: ['IDE Extension'],
+          affiliation: 'w3c',
+        },
       ],
     },
     'WoT Software and Middleware': {

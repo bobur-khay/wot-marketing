@@ -50,7 +50,7 @@
           "languages": [
             "Java"
           ],
-          "lastUpdated": "2026-12-10T15:30:00Z",
+          "lastUpdated": "2026-12-14T02:48:41Z",
           "homepageUrl": "https://eclipse.dev/ditto/",
           "platforms": [
             "Library"
@@ -157,7 +157,7 @@
           "languages": [
             "Java"
           ],
-          "lastUpdated": "2026-12-10T15:30:00Z",
+          "lastUpdated": "2026-12-14T02:48:41Z",
           "homepageUrl": "https://eclipse.dev/ditto/",
           "platforms": [
             "Library"
@@ -547,6 +547,19 @@
           ],
           "license": "MIT License",
           "affiliation": null
+        },
+        {
+          "name": "Override test",
+          "description": "Override description",
+          "repoUrl": "https://github.com/eclipse-thingweb/wotpy",
+          "languages": [],
+          "lastUpdated": "2026-11-08T15:05:07Z",
+          "homepageUrl": "https://app.netlify.com/projects/wot-marketing-personal-repo/configuration/general",
+          "platforms": [
+            "IDE Extension"
+          ],
+          "license": "MIT License",
+          "affiliation": "w3c"
         }
       ]
     },
@@ -585,7 +598,7 @@
           "description": "WebThings Gateway - a self-hosted web application for monitoring and controlling a building over the web",
           "repoUrl": "https://github.com/WebThingsIO/gateway/",
           "languages": [],
-          "lastUpdated": "2026-12-11T17:51:29Z",
+          "lastUpdated": "2026-12-14T13:00:31Z",
           "homepageUrl": "http://webthings.io/gateway",
           "platforms": [
             "Service",
