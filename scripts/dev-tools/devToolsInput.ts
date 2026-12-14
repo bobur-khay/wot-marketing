@@ -294,6 +294,12 @@ export const devToolsInput: DevToolsInput = {
           repoUrl: 'https://github.com/project-eria/gateway-knx',
           platforms: ['Service'],
         },
+        {
+          name: 'Test Title',
+          repoUrl: 'https://github.com/wot-oss/tmc',
+          platforms: ['CLI', 'Browser'],
+          affiliation: 'Bobur',
+        },
       ],
     },
     'Online Things': {
