@@ -304,5 +304,17 @@
     "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
     "title": "Composite Digital Twins: From Formalization to a Scalable, Semantic Graph-Based Architecture with OpenTwins",
     "type": "Journal Article"
+  },
+  {
+    "authors": [
+      "Yann LeCun",
+      "Yoshua Bengio",
+      "Geoffrey Hinton"
+    ],
+    "date": "2015-05-27",
+    "link": "https://doi.org/10.1038/nature14539",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "Deep learning",
+    "type": "Journal Article"
   }
 ]
