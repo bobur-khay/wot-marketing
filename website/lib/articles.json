@@ -77,6 +77,13 @@
     "date": "2020-04"
   },
   {
+    "title": "Test Title",
+    "url": "https://de.wikipedia.org/wiki/Wikipedia:Hauptseite",
+    "type": "News",
+    "publisher": "Bobur Khayitov",
+    "date": "2016-04"
+  },
+  {
     "title": "W3C and OPCF to integrate OPC-UA into the Web of Things",
     "url": "https://opcfoundation.org/news/press-releases/opc-foundation-and-w3c-agree-to-cooperate-together-to-ensure-interoperability-for-iot/",
     "type": "Press Release",
