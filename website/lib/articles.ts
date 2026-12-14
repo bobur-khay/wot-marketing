@@ -70,6 +70,13 @@ export const ARTICLES: Article[] = [
     date: '2022-11',
   },
   {
+    title: "Bob's Article",
+    url: 'https://github.com/eclipse-thingweb/wotpy',
+    type: 'News',
+    publisher: 'Bobur',
+    date: '2021-09',
+  },
+  {
     title: "(DE) WoT's up IoT - Schnelle IoT-Anwendungsentwicklung mit W3C Web of Things",
     url: 'https://www.heise.de/hintergrund/WoT-s-up-IoT-Schnelle-IoT-Anwendungsentwicklung-mit-W3C-Web-of-Things-6164567.html',
     type: 'News',
