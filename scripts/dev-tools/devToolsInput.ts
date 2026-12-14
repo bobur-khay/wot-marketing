@@ -55,6 +55,11 @@ export const devToolsInput: DevToolsInput = {
           platforms: ['CLI'],
           affiliation: 'Web of Things Open Source Projects',
         },
+        {
+          repoUrl: 'https://github.com/eclipse-thingweb/wotpy',
+          platforms: ['Library'],
+          affiliation: 'daf',
+        },
       ],
     },
     'Runtimes for TD Exposers': {
