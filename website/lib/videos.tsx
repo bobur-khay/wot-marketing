@@ -18,6 +18,7 @@ import thumbAsc2020 from '@/public/video-previews/video-thumbnail-asc-2020.webp'
 import thumbSiemens from '@/public/video-previews/video-thumbnail-siemens.webp';
 import thumbLemonbeat from '@/public/video-previews/video-thumbnail-lemonbeat.webp';
 import thumbJeffJaffe from '@/public/video-previews/video-thumbnail-jeff-jaffe.webp';
+import thumbIssue46 from '@/public/video-previews/video-thumbnail-issue-46.webp';
 
 export interface Video {
   title: string;
@@ -100,6 +101,11 @@ export const VIDEO_SECTIONS: VideoSection[] = [
   {
     title: 'Interviews, Meetings, Conferences',
     videos: [
+      {
+        title: 'Test video',
+        url: 'https://www.youtube.com/watch?v=kQf7sUyjQ_o',
+        thumbnail: thumbIssue46,
+      },
       {
         title: 'WoT@Industry Conference 2024',
         url: 'https://www.youtube.com/watch?v=gIMSnJqhtRY',
